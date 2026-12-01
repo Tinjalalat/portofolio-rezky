@@ -323,5 +323,52 @@ if (lightbox) {
   });
 }
 
+// ===== PDF Certificate Viewer Modal =====
+const pdfModal = document.getElementById('pdfModal');
+if (pdfModal) {
+  const pdfFrame = pdfModal.querySelector('.pdf-viewer-frame');
+  const pdfTitle = pdfModal.querySelector('.pdf-modal-title');
+  const pdfOrg = pdfModal.querySelector('.pdf-modal-org');
+  const pdfNewTab = pdfModal.querySelector('.pdf-modal-newtab');
+  const pdfDownload = pdfModal.querySelector('.pdf-modal-download');
+  const pdfClose = pdfModal.querySelector('.pdf-modal-close');
+  const pdfBackdrop = pdfModal.querySelector('.pdf-modal-backdrop');
+
+  function openPdfModal(src, title, org) {
+    if (pdfFrame) pdfFrame.src = src;
+    if (pdfTitle) pdfTitle.textContent = title || 'Sertifikat';
+    if (pdfOrg) pdfOrg.textContent = org || '';
+    if (pdfNewTab) pdfNewTab.href = src;
+    if (pdfDownload) pdfDownload.href = src;
+
+    pdfModal.classList.add('active');
+    pdfModal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lightbox-open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closePdfModal() {
+    pdfModal.classList.remove('active');
+    pdfModal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lightbox-open');
+    document.body.style.overflow = '';
+    if (pdfFrame) pdfFrame.src = '';
+  }
+
+  document.querySelectorAll('.js-open-pdf').forEach(btn => {
+    btn.addEventListener('click', () => {
+      openPdfModal(btn.dataset.pdf, btn.dataset.title, btn.dataset.org);
+    });
+  });
+
+  if (pdfClose) pdfClose.addEventListener('click', closePdfModal);
+  if (pdfBackdrop) pdfBackdrop.addEventListener('click', closePdfModal);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && pdfModal.classList.contains('active')) {
+      closePdfModal();
+    }
+  });
+}
+
 console.log('%c🔥 Portfolio V3 Loaded!', 'color:#f97316; font-size:16px; font-weight:bold;');
 

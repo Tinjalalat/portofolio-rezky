@@ -7,7 +7,7 @@
   <meta name="description" content="Portfolio Muh. Rezky Al Banjari — Web Developer, Creative Designer, IT Support" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=3" />
+  <link rel="stylesheet" href="css/style.css?v=4" />
 </head>
 <body>
   <!-- Scroll Progress Bar -->
@@ -681,21 +681,66 @@
         <div class="section-line"></div>
       </div>
 
-      <div class="cert-featured reveal-stagger hoverable" data-delay="0.1">
-        <div class="card-glow-effect"></div>
-        <div class="cert-featured-gradient"></div>
-        <div class="cert-featured-inner">
-          <div class="cert-featured-badge">⭐ FEATURED</div>
-          <span class="cert-date-tag">Lulus Penuh — Januari 2026</span>
-          <h3>Front-End Web & Back-End with AI — Program Asah</h3>
-          <p class="cert-org-text">Dicoding Indonesia × Accenture</p>
-          <p>Menyelesaikan 13 modul pembelajaran komprehensif:</p>
-          <div class="cert-modules">
-            <span>Dasar Pemrograman</span><span>Git/GitHub</span><span>HTML/CSS</span>
-            <span>JavaScript</span><span>DOM & Web Storage</span><span>CSS Grid</span>
-            <span>Web Component</span><span>PWA</span><span>Cloud AWS</span>
-            <span>Node.js</span><span>RESTful API</span><span>AI Basics</span>
-            <span>Capstone Project</span>
+      <div class="cert-featured-grid">
+        <!-- BNSP Certificate -->
+        <div class="cert-featured reveal-stagger hoverable" data-delay="0.1">
+          <div class="card-glow-effect"></div>
+          <div class="cert-featured-gradient cert-featured-gradient-bnsp"></div>
+          <div class="cert-featured-inner">
+            <div class="cert-featured-badge cert-badge-bnsp">🏛️ SERTIFIKASI NASIONAL (BNSP)</div>
+            <span class="cert-date-tag">15 Juli 2026 • Berlaku 3 Tahun</span>
+            <h3>Sertifikat Kompetensi — Okupasi Pemrogram (Programmer)</h3>
+            <p class="cert-org-text">Badan Nasional Sertifikasi Profesi (BNSP) × LSP Universitas Gunadarma</p>
+            <span class="cert-credential-id">No. 62019 2514 5 0026135 2026 • Reg. TIK.705.01954.2026</span>
+            <p>Menyelesaikan 9 Unit Kompetensi SKKNI Bidang Pemrograman:</p>
+            <div class="cert-modules">
+              <span>Spesifikasi Program</span><span>Guidelines & Best Practices</span><span>Pemrograman Terstruktur</span>
+              <span>Pemrograman Berorientasi Objek</span><span>Library Pre-Existing</span><span>Akses Basis Data</span>
+              <span>Dokumen Kode Program</span><span>Debugging</span><span>Unit Testing</span>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn cert-btn-primary js-open-pdf"
+                data-pdf="certificates/sertfi%20BNSP.pdf"
+                data-title="Sertifikat Kompetensi BNSP — Okupasi Pemrogram"
+                data-org="BNSP × LSP Universitas Gunadarma • 15 Juli 2026">
+                📄 Lihat Sertifikat (PDF)
+              </button>
+              <a href="certificates/sertfi%20BNSP.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn cert-btn-ghost">
+                ↗ Buka / Download
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Program Asah Certificate -->
+        <div class="cert-featured reveal-stagger hoverable" data-delay="0.18">
+          <div class="card-glow-effect"></div>
+          <div class="cert-featured-gradient"></div>
+          <div class="cert-featured-inner">
+            <div class="cert-featured-badge">⭐ FEATURED GRADUATE</div>
+            <span class="cert-date-tag">Lulus Penuh — 14 Januari 2026</span>
+            <h3>Front-End Web & Back-End with AI — Program Asah</h3>
+            <p class="cert-org-text">Dicoding Indonesia × Accenture</p>
+            <span class="cert-credential-id">No. Sertifikat: ASAH/GRAD/XXVI-01/F891D5Y1045</span>
+            <p>Menyelesaikan 13 modul pembelajaran komprehensif:</p>
+            <div class="cert-modules">
+              <span>Dasar Pemrograman</span><span>Git/GitHub</span><span>HTML/CSS</span>
+              <span>JavaScript</span><span>DOM & Web Storage</span><span>CSS Grid</span>
+              <span>Web Component</span><span>PWA</span><span>Cloud AWS</span>
+              <span>Node.js</span><span>RESTful API</span><span>AI Basics</span>
+              <span>Capstone Project</span>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="cert-btn cert-btn-primary js-open-pdf"
+                data-pdf="certificates/%5BAsah%202025%5D%20Sertifikat%20-%20F891D5Y1045%20-%20M.Rezky%20Al%20Banjari.pdf"
+                data-title="Sertifikat Kelulusan Program Asah 2025"
+                data-org="Dicoding Indonesia × Accenture • 14 Januari 2026">
+                📄 Lihat Sertifikat (PDF)
+              </button>
+              <a href="certificates/%5BAsah%202025%5D%20Sertifikat%20-%20F891D5Y1045%20-%20M.Rezky%20Al%20Banjari.pdf" target="_blank" rel="noopener noreferrer" class="cert-btn cert-btn-ghost">
+                ↗ Buka / Download
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -844,10 +889,31 @@
     </div>
   </div>
 
+  <!-- ===== PDF Certificate Viewer Modal ===== -->
+  <div class="pdf-modal" id="pdfModal" aria-hidden="true">
+    <div class="pdf-modal-backdrop"></div>
+    <div class="pdf-modal-content">
+      <div class="pdf-modal-header">
+        <div>
+          <h3 class="pdf-modal-title"></h3>
+          <p class="pdf-modal-org"></p>
+        </div>
+        <div class="pdf-modal-actions">
+          <a class="pdf-modal-link pdf-modal-newtab" href="" target="_blank" rel="noopener noreferrer">↗ Buka Tab Baru</a>
+          <a class="pdf-modal-link pdf-modal-link-outline pdf-modal-download" href="" download>⬇ Download</a>
+          <button type="button" class="pdf-modal-close" aria-label="Tutup modal">&times;</button>
+        </div>
+      </div>
+      <div class="pdf-modal-frame-wrap">
+        <iframe class="pdf-viewer-frame" src="" title="Preview Sertifikat PDF"></iframe>
+      </div>
+    </div>
+  </div>
+
   <!-- Custom Cursor (Placed at end of body to guarantee it renders on top) -->
   <div class="cursor-dot"></div>
   <div class="cursor-ring"></div>
 
-  <script src="js/script.js?v=2"></script>
+  <script src="js/script.js?v=3"></script>
 </body>
 </html>
