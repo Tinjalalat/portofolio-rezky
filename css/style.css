@@ -354,21 +354,21 @@ body.lightbox-open .cursor-dot { background:#ff6a00 !important; box-shadow:0 0 1
 
 /* ===== Projects ===== */
 .projects-showcase { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
-.project-card { position:relative; background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); transition:all 0.4s var(--ease); }
+.project-card { position:relative; background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); transition:all 0.4s var(--ease); display:flex; flex-direction:column; }
 .project-card:hover { border-color:var(--border-hover); transform:translateY(-8px); box-shadow:var(--shadow-glow-strong); }
-.pcard-visual { height:180px; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden; background:linear-gradient(135deg, hsl(var(--card-hue),85%,95%), hsl(calc(var(--card-hue)+40),80%,92%)); }
+.pcard-visual { height:180px; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden; background:linear-gradient(135deg, hsl(var(--card-hue),85%,95%), hsl(calc(var(--card-hue)+40),80%,92%)); flex-shrink:0; }
 .pcard-visual-bg { position:absolute; inset:0; background:linear-gradient(135deg, hsl(var(--card-hue),90%,65%), hsl(calc(var(--card-hue)+40),85%,60%)); opacity:0; transition:opacity 0.5s; }
 .project-card:hover .pcard-visual-bg { opacity:0.15; }
 .pcard-emoji { font-size:4rem; position:relative; z-index:1; transition:transform 0.4s; filter:drop-shadow(0 4px 8px rgba(0,0,0,0.1)); }
 .project-card:hover .pcard-emoji { transform:scale(1.15) rotate(-5deg); }
-.pcard-body { padding:28px; }
-.pcard-label { font-family:'JetBrains Mono',monospace; font-size:0.72rem; color:var(--accent); text-transform:uppercase; letter-spacing:2px; font-weight:600; display:inline-block; padding:4px 12px; background:rgba(249,115,22,0.06); border:1px solid rgba(249,115,22,0.1); border-radius:50px; margin-bottom:12px; }
+.pcard-body { padding:28px; display:flex; flex-direction:column; flex:1; }
+.pcard-label { font-family:'JetBrains Mono',monospace; font-size:0.72rem; color:var(--accent); text-transform:uppercase; letter-spacing:2px; font-weight:600; display:inline-block; align-self:flex-start; padding:4px 12px; background:rgba(249,115,22,0.06); border:1px solid rgba(249,115,22,0.1); border-radius:50px; margin-bottom:12px; }
 .pcard-body h3 { font-size:1.15rem; margin-bottom:10px; }
 .pcard-body p { color:var(--text-2); font-size:0.88rem; margin-bottom:16px; }
-.pcard-tech { display:flex; flex-wrap:wrap; gap:8px; }
+.pcard-tech { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px; }
 .pcard-tech span { padding:4px 12px; background:var(--bg-2); border:1px solid var(--border); border-radius:6px; font-size:0.75rem; color:var(--text-2); font-family:'JetBrains Mono',monospace; }
 
-.pcard-actions { margin-top:18px; padding-top:16px; border-top:1px solid var(--border); display:flex; align-items:center; gap:12px; }
+.pcard-actions { margin-top:auto; padding-top:16px; border-top:1px solid var(--border); display:flex; align-items:center; gap:12px; }
 .pcard-btn {
   display:inline-flex; align-items:center; gap:8px; padding:8px 18px; border-radius:8px;
   background:var(--bg-2); border:1.5px solid var(--border);
