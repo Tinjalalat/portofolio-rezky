@@ -284,6 +284,15 @@ body.lightbox-open .cursor-dot { background:#ff6a00 !important; box-shadow:0 0 1
 .work-image:hover .work-overlay-zoom { transform:translateY(0); opacity:1; }
 .work-overlay h4 { color:white; font-size:1rem; margin-bottom:4px; font-weight:700; font-family:'Syne',sans-serif; }
 .work-overlay p { color:rgba(255,255,255,0.85); font-size:0.78rem; font-family:'JetBrains Mono',monospace; }
+.work-proof-link {
+  display:inline-flex; align-items:center; gap:6px; align-self:flex-start;
+  margin-top:10px; padding:6px 14px; border-radius:50px;
+  background:linear-gradient(135deg, #f59e0b, #ec4899); color:#ffffff;
+  font-size:0.76rem; font-weight:600; font-family:'Space Grotesk',sans-serif;
+  text-decoration:none; cursor:pointer !important; position:relative; z-index:5;
+  box-shadow:0 4px 14px rgba(236,72,153,0.35); transition:all 0.25s ease;
+}
+.work-proof-link:hover { transform:translateY(-2px) scale(1.03); box-shadow:0 6px 18px rgba(236,72,153,0.55); }
 
 /* ===== Lightbox Modal ===== */
 .lightbox-modal {
@@ -351,6 +360,13 @@ body.lightbox-open .cursor-dot { background:#ff6a00 !important; box-shadow:0 0 1
   text-decoration:none; cursor:pointer !important; transition:all 0.25s ease;
 }
 .lightbox-download-btn:hover { transform:translateY(-2px); box-shadow:0 4px 15px rgba(249,115,22,0.4); }
+.lightbox-proof-btn {
+  font-size:0.8rem; font-weight:600; color:#fff;
+  background:linear-gradient(135deg, #f59e0b, #ec4899); padding:7px 16px; border-radius:50px;
+  text-decoration:none; cursor:pointer !important; transition:all 0.25s ease;
+  display:inline-flex; align-items:center; gap:6px;
+}
+.lightbox-proof-btn:hover { transform:translateY(-2px); box-shadow:0 4px 15px rgba(236,72,153,0.45); }
 
 /* ===== Projects ===== */
 .projects-showcase { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
@@ -396,6 +412,7 @@ a.work-image { display:block; text-decoration:none; color:inherit; }
 .exp-badge { margin-left:auto; padding:6px 16px; background:var(--gradient); border-radius:50px; font-size:0.8rem; color:white; font-family:'JetBrains Mono',monospace; font-weight:600; }
 .exp-achievements li { position:relative; padding-left:24px; margin-bottom:12px; color:var(--text-2); font-size:0.92rem; }
 .exp-bullet { position:absolute; left:0; color:var(--accent); font-weight:bold; }
+.exp-actions { margin-top:20px; padding-top:18px; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:12px; }
 
 /* ===== Certifications ===== */
 .cert-featured-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; margin-bottom:40px; }

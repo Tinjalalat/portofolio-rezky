@@ -269,16 +269,26 @@ if (lightbox) {
   const lbTitle = lightbox.querySelector('.lightbox-title');
   const lbTools = lightbox.querySelector('.lightbox-tools');
   const lbDims = lightbox.querySelector('.lightbox-dimensions');
+  const lbProof = lightbox.querySelector('.lightbox-proof-btn');
   const lbDl = lightbox.querySelector('.lightbox-download-btn');
   const lbClose = lightbox.querySelector('.lightbox-close');
   const lbBackdrop = lightbox.querySelector('.lightbox-backdrop');
 
-  function openLightbox(src, title, tools, alt) {
+  function openLightbox(src, title, tools, alt, proofUrl) {
     lbImg.src = src;
     lbImg.alt = alt || title || 'Artwork';
     lbTitle.textContent = title || 'Artwork';
     lbTools.textContent = tools || '';
     if (lbDl) lbDl.href = src;
+    if (lbProof) {
+      if (proofUrl) {
+        lbProof.href = proofUrl;
+        lbProof.style.display = 'inline-flex';
+      } else {
+        lbProof.href = '';
+        lbProof.style.display = 'none';
+      }
+    }
     if (lbDims) lbDims.textContent = 'Memuat dimensi...';
 
     lbImg.onload = () => {
@@ -307,9 +317,11 @@ if (lightbox) {
       const trigger = item.querySelector('.work-image');
       trigger.style.cursor = 'zoom-in';
       trigger.addEventListener('click', (e) => {
+        if (e.target.closest('a')) return;
         const title = item.querySelector('.work-overlay h4')?.textContent || '';
         const tools = item.querySelector('.work-overlay p')?.textContent || '';
-        openLightbox(img.getAttribute('src'), title, tools, img.getAttribute('alt'));
+        const proofUrl = item.dataset.proof || '';
+        openLightbox(img.getAttribute('src'), title, tools, img.getAttribute('alt'), proofUrl);
       });
     }
   });
